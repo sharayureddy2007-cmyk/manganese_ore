@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manganese Reserve Detection</title>
+    <link rel="stylesheet" href="https://js.arcgis.com/4.34/esri/themes/light/main.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- MENU BUTTON -->
+    <button id="menuBtn" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- SIDEBAR -->
+    <div id="sidePanel">
+        <div id="menuOptions">
+            <button class="menuOption">🛠️ &nbsp; Tools</button>
+            <button class="menuOption">⚡ &nbsp; Efficiency</button>
+            <button class="menuOption">📊 &nbsp; Analysis</button>
+            <button class="menuOption">🗺️ &nbsp; Map Layers</button>
+            <button class="menuOption">ℹ️ &nbsp; About</button>
+        </div>
+    </div>
+
+    <!-- MAIN WEBSITE -->
+    <h1>Manganese Reserve Detection</h1>
+    <p id="instruction">
+        Click "Select Area", then click 4 points on the satellite map.
+    </p>
+
+    <!-- MAP -->
+    <div id="map"></div>
+
+    <!-- BUTTONS -->
+    <div class="buttons">
+        <button id="selectBtn">Select Area</button>
+        <button id="analyzeBtn" disabled>Analyze Area</button>
+        <button id="clearBtn">Clear</button>
+    </div>
+
+    <!-- INFORMATION -->
+    <div class="info">
+        <p id="areaInfo">No area selected yet.</p>
+        <p id="prediction">AI prediction will appear here.</p>
+    </div>
+
+    <!-- ARCGIS -->
+    <script src="https://js.arcgis.com/4.34/"></script>
+    <script src="index.js"></script>
+
+    <!-- MENU SCRIPT -->
+    <script>
+        const menuBtn = document.getElementById("menuBtn");
+        const sidePanel = document.getElementById("sidePanel");
+        menuBtn.addEventListener("click", function () {
+            sidePanel.classList.toggle("open");
+            menuBtn.classList.toggle("active");
+        });
+    </script>
+</body>
+</html>

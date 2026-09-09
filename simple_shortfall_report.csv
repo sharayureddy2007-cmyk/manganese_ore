@@ -1,0 +1,101 @@
+region_id,predicted_ore,has_shortfall,missing_tonnes,primary_reason,recommended_action
+0,344.1494445800781,True,55.850555419921875,Under-Explored Area,Conduct ground drilling surveys to confirm reserves.
+1,155.84603881835938,True,244.15396118164062,Low Infrastructure / Mining Activity,Invest in local mining gear and roads.
+2,275.6604919433594,True,124.33950805664062,Low Infrastructure / Mining Activity,Invest in local mining gear and roads.
+3,390.1217346191406,True,9.878265380859375,High Vegetation Cover,Deploy SAR Radar or Hyperspectral imaging.
+4,564.1624145507812,False,0.0,No Shortfall,None required.
+5,605.0360717773438,False,0.0,No Shortfall,None required.
+6,488.1848449707031,False,0.0,No Shortfall,None required.
+7,198.67047119140625,True,201.32952880859375,Heavy Rainfall / Cloud Cover,Schedule satellite passes during dry season.
+8,360.3977966308594,True,39.602203369140625,Low Infrastructure / Mining Activity,Invest in local mining gear and roads.
+9,249.19692993164062,True,150.80307006835938,Low Infrastructure / Mining Activity,Invest in local mining gear and roads.
+10,475.6173095703125,False,0.0,No Shortfall,None required.
+11,94.20054626464844,True,305.79945373535156,Under-Explored Area,Conduct ground drilling surveys to confirm reserves.
+12,135.49124145507812,True,264.5087585449219,Under-Explored Area,Conduct ground drilling surveys to confirm reserves.
+13,587.6299438476562,False,0.0,No Shortfall,None required.
+14,610.1240234375,False,0.0,No Shortfall,None required.
+15,527.0178833007812,False,0.0,No Shortfall,None required.
+16,375.1687927246094,True,24.831207275390625,Heavy Rainfall / Cloud Cover,Schedule satellite passes during dry season.
+17,311.220947265625,True,88.779052734375,Under-Explored Area,Conduct ground drilling surveys to confirm reserves.
+18,315.7603759765625,True,84.2396240234375,Heavy Rainfall / Cloud Cover,Schedule satellite passes during dry season.
+19,419.5230407714844,False,0.0,No Shortfall,None required.
+20,357.57318115234375,True,42.42681884765625,Heavy Rainfall / Cloud Cover,Schedule satellite passes during dry season.
+21,557.9968872070312,False,0.0,No Shortfall,None required.
+22,480.5149841308594,False,0.0,No Shortfall,None required.
+23,358.7841491699219,True,41.215850830078125,Under-Explored Area,Conduct ground drilling surveys to confirm reserves.
+24,508.8204040527344,False,0.0,No Shortfall,None required.
+25,283.50634765625,True,116.49365234375,Low Infrastructure / Mining Activity,Invest in local mining gear and roads.
+26,518.4036254882812,False,0.0,No Shortfall,None required.
+27,368.2223205566406,True,31.777679443359375,Heavy Rainfall / Cloud Cover,Schedule satellite passes during dry season.
+28,399.8785400390625,True,0.1214599609375,High Vegetation Cover,Deploy SAR Radar or Hyperspectral imaging.
+29,464.5069885253906,False,0.0,No Shortfall,None required.
+30,297.6480712890625,True,102.3519287109375,Under-Explored Area,Conduct ground drilling surveys to confirm reserves.
+31,546.9841918945312,False,0.0,No Shortfall,None required.
+32,411.8044738769531,False,0.0,No Shortfall,None required.
+33,150.626708984375,True,249.373291015625,Under-Explored Area,Conduct ground drilling surveys to confirm reserves.
+34,44.500553131103516,True,355.4994468688965,Heavy Rainfall / Cloud Cover,Schedule satellite passes during dry season.
+35,139.18630981445312,True,260.8136901855469,Under-Explored Area,Conduct ground drilling surveys to confirm reserves.
+36,521.7398681640625,False,0.0,No Shortfall,None required.
+37,545.8961181640625,False,0.0,No Shortfall,None required.
+38,310.561279296875,True,89.438720703125,High Vegetation Cover,Deploy SAR Radar or Hyperspectral imaging.
+39,287.0173645019531,True,112.98263549804688,Heavy Rainfall / Cloud Cover,Schedule satellite passes during dry season.
+40,519.4472045898438,False,0.0,No Shortfall,None required.
+41,414.2571105957031,False,0.0,No Shortfall,None required.
+42,501.9195861816406,False,0.0,No Shortfall,None required.
+43,188.6420135498047,True,211.3579864501953,High Vegetation Cover,Deploy SAR Radar or Hyperspectral imaging.
+44,439.62322998046875,False,0.0,No Shortfall,None required.
+45,381.1092224121094,True,18.890777587890625,High Vegetation Cover,Deploy SAR Radar or Hyperspectral imaging.
+46,463.06573486328125,False,0.0,No Shortfall,None required.
+47,345.8623046875,True,54.1376953125,Under-Explored Area,Conduct ground drilling surveys to confirm reserves.
+48,386.1666564941406,True,13.833343505859375,Under-Explored Area,Conduct ground drilling surveys to confirm reserves.
+49,566.17578125,False,0.0,No Shortfall,None required.
+50,137.26217651367188,True,262.7378234863281,Heavy Rainfall / Cloud Cover,Schedule satellite passes during dry season.
+51,347.51593017578125,True,52.48406982421875,High Vegetation Cover,Deploy SAR Radar or Hyperspectral imaging.
+52,318.1270446777344,True,81.87295532226562,High Vegetation Cover,Deploy SAR Radar or Hyperspectral imaging.
+53,162.21934509277344,True,237.78065490722656,Under-Explored Area,Conduct ground drilling surveys to confirm reserves.
+54,160.05580139160156,True,239.94419860839844,Heavy Rainfall / Cloud Cover,Schedule satellite passes during dry season.
+55,253.53692626953125,True,146.46307373046875,High Vegetation Cover,Deploy SAR Radar or Hyperspectral imaging.
+56,440.6231689453125,False,0.0,No Shortfall,None required.
+57,537.6734619140625,False,0.0,No Shortfall,None required.
+58,678.0465698242188,False,0.0,No Shortfall,None required.
+59,433.1989440917969,False,0.0,No Shortfall,None required.
+60,413.7959289550781,False,0.0,No Shortfall,None required.
+61,542.3367919921875,False,0.0,No Shortfall,None required.
+62,193.69454956054688,True,206.30545043945312,Low Infrastructure / Mining Activity,Invest in local mining gear and roads.
+63,428.644775390625,False,0.0,No Shortfall,None required.
+64,660.3196411132812,False,0.0,No Shortfall,None required.
+65,301.8284912109375,True,98.1715087890625,Heavy Rainfall / Cloud Cover,Schedule satellite passes during dry season.
+66,657.5315551757812,False,0.0,No Shortfall,None required.
+67,390.05712890625,True,9.94287109375,High Vegetation Cover,Deploy SAR Radar or Hyperspectral imaging.
+68,399.4179992675781,True,0.582000732421875,Under-Explored Area,Conduct ground drilling surveys to confirm reserves.
+69,41.71367263793945,True,358.28632736206055,Under-Explored Area,Conduct ground drilling surveys to confirm reserves.
+70,191.10118103027344,True,208.89881896972656,Under-Explored Area,Conduct ground drilling surveys to confirm reserves.
+71,412.5320129394531,False,0.0,No Shortfall,None required.
+72,489.34356689453125,False,0.0,No Shortfall,None required.
+73,311.82537841796875,True,88.17462158203125,High Vegetation Cover,Deploy SAR Radar or Hyperspectral imaging.
+74,159.62472534179688,True,240.37527465820312,Under-Explored Area,Conduct ground drilling surveys to confirm reserves.
+75,218.39170837402344,True,181.60829162597656,High Vegetation Cover,Deploy SAR Radar or Hyperspectral imaging.
+76,382.1971130371094,True,17.802886962890625,Heavy Rainfall / Cloud Cover,Schedule satellite passes during dry season.
+77,402.2412414550781,False,0.0,No Shortfall,None required.
+78,472.6141357421875,False,0.0,No Shortfall,None required.
+79,508.90185546875,False,0.0,No Shortfall,None required.
+80,251.58424377441406,True,148.41575622558594,Under-Explored Area,Conduct ground drilling surveys to confirm reserves.
+81,347.7041320800781,True,52.295867919921875,Low Infrastructure / Mining Activity,Invest in local mining gear and roads.
+82,408.0375061035156,False,0.0,No Shortfall,None required.
+83,571.1805419921875,False,0.0,No Shortfall,None required.
+84,531.3348388671875,False,0.0,No Shortfall,None required.
+85,491.3802490234375,False,0.0,No Shortfall,None required.
+86,171.4832763671875,True,228.5167236328125,Heavy Rainfall / Cloud Cover,Schedule satellite passes during dry season.
+87,214.29917907714844,True,185.70082092285156,Under-Explored Area,Conduct ground drilling surveys to confirm reserves.
+88,269.3946533203125,True,130.6053466796875,High Vegetation Cover,Deploy SAR Radar or Hyperspectral imaging.
+89,489.9889221191406,False,0.0,No Shortfall,None required.
+90,606.0424194335938,False,0.0,No Shortfall,None required.
+91,197.83995056152344,True,202.16004943847656,Low Infrastructure / Mining Activity,Invest in local mining gear and roads.
+92,206.3152618408203,True,193.6847381591797,Heavy Rainfall / Cloud Cover,Schedule satellite passes during dry season.
+93,393.65380859375,True,6.34619140625,Heavy Rainfall / Cloud Cover,Schedule satellite passes during dry season.
+94,193.7156982421875,True,206.2843017578125,Low Infrastructure / Mining Activity,Invest in local mining gear and roads.
+95,513.6715087890625,False,0.0,No Shortfall,None required.
+96,486.4650573730469,False,0.0,No Shortfall,None required.
+97,316.3739013671875,True,83.6260986328125,Heavy Rainfall / Cloud Cover,Schedule satellite passes during dry season.
+98,567.3660278320312,False,0.0,No Shortfall,None required.
+99,548.8260498046875,False,0.0,No Shortfall,None required.
