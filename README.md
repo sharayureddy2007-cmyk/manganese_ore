@@ -12,4 +12,4 @@ Model 2 (regional regressor) takes [mean_ndvi, rainfall, mining_activity, estima
       ↓
 predicted_production_tonnes → compare to DEMAND_BENCHMARK → shortfall + missing_tonnes
       ↓
-JSON response: summary stats + heatmap points
+JSON response: summary stats + heatmap points.
