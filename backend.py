@@ -25,7 +25,8 @@ model_2.load_model("model_2_regressor.json")
 
 DEMAND_BENCHMARK = 250.0
 
-ACTION_MAP = {
+ACTION_MAP = 
+{
     "No Shortfall": "None required.",
     "High Vegetation Cover": "Deploy SAR Radar or Hyperspectral imaging.",
     "Heavy Rainfall / Cloud Cover": "Schedule satellite passes during dry season.",
